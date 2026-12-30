@@ -38,3 +38,7 @@ Testing so far is light: a few trial prompts, not a benchmark. No claim is made 
 ## Credits
 
 Inspired by the three decision skills described by Lauren Tan (@poteto) and by the diagrams of them by @Av1dlive. This is an independent adaptation for personal use and is not affiliated with or endorsed by either of them.
+
+## License
+
+[MIT](LICENSE)
